@@ -1,0 +1,13 @@
+:root {
+    scrollbar-gutter: auto !important;
+}
+
+a{color: darkcyan; text-decoration:none; font-size: 125%;}
+
+h3{font-size:500%;}
+
+h2{font-size: 150%;}
+
+body, h1, h2, h3, a  {
+  font-family: Georgia, serif;
+}
