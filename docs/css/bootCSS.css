@@ -10,6 +10,8 @@ h2{font-size: 150%;}
 
 h4{color:white; font-style: italic;}
 
+body{color:white}
+
 body, h2, h3, h4, a, p  {
   font-family: Baskervville;
 }
