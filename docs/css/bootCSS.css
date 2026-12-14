@@ -2,18 +2,24 @@
     scrollbar-gutter: auto !important;
 }
 
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&family=Gloock&display=swap');
+</style>
+
 a{color: darkcyan; text-decoration:none; font-size: 125%;}
 
-h3{font-size:500%;}
+h3{font-size:500%; color:black}
 
-h2{font-size: 150%;}
+h2{font-size: 150%; color:black}
 
 h4{color:white; font-style: italic; font-size: 150%}
 
 body{color:white}
 
+p{color:black}
+
 body, h2, h3, h4, a, p  {
   font-family: Baskervville;
 }
 
-h1{font-family: Gloock;}
+h1{font-family: Gloock; color:black}
