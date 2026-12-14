@@ -17,7 +17,7 @@ h4{color:white; font-style: italic; font-size: 150%}
 p{color:black}
 
 h2, h3, h4, a, p  {
-  font-family: Baskervville;
+  font-family: Baskervville;color: black;
 }
 
 h1{font-family: Gloock; color:black}
