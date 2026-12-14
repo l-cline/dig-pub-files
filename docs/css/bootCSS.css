@@ -8,6 +8,10 @@ h3{font-size:500%;}
 
 h2{font-size: 150%;}
 
-body, h1, h2, h3, a  {
-  font-family: Georgia, serif;
+h4{color:white; font-style: italic;}
+
+body, h2, h3, h4, a, p  {
+  font-family: Baskervville;
 }
+
+h1{font-family: Gloock;}
